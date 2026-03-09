@@ -1,0 +1,12 @@
+shaders = 1
+
+shader0 = ambilight.glsl
+filter_linear0 = true
+scale_type0 = viewport
+
+parameters = "AMBI_GAME_SIZE;AMBI_BLUR_RADIUS;AMBI_BRIGHTNESS;AMBI_FALLOFF;AMBI_EDGE_SAMPLES"
+AMBI_GAME_SIZE = "0.85"
+AMBI_BLUR_RADIUS = "8.0"
+AMBI_BRIGHTNESS = "0.7"
+AMBI_FALLOFF = "2.0"
+AMBI_EDGE_SAMPLES = "16.0"
