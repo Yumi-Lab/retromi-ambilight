@@ -1,0 +1,17 @@
+// Cinematic — Deep, subtle glow for immersive gaming sessions
+shaders = 1
+
+shader0 = ambilight.glsl
+filter_linear0 = true
+scale_type0 = viewport
+
+parameters = "AMBI_BRIGHTNESS;AMBI_FALLOFF;AMBI_SPREAD;AMBI_CORNER_RADIUS;AMBI_BREATHING;AMBI_BREATHING_SPEED;AMBI_SATURATION;AMBI_ASPECT;AMBI_GAME_ZOOM"
+AMBI_BRIGHTNESS = "0.45"
+AMBI_FALLOFF = "3.5"
+AMBI_SPREAD = "0.15"
+AMBI_CORNER_RADIUS = "0.5"
+AMBI_BREATHING = "0.01"
+AMBI_BREATHING_SPEED = "0.4"
+AMBI_SATURATION = "1.1"
+AMBI_ASPECT = "1.3333"
+AMBI_GAME_ZOOM = "0.0"

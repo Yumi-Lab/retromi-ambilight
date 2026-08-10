@@ -1,0 +1,17 @@
+// Arcade Neon — Punchy, saturated glow like a neon-lit arcade cabinet
+shaders = 1
+
+shader0 = ambilight.glsl
+filter_linear0 = true
+scale_type0 = viewport
+
+parameters = "AMBI_BRIGHTNESS;AMBI_FALLOFF;AMBI_SPREAD;AMBI_CORNER_RADIUS;AMBI_BREATHING;AMBI_BREATHING_SPEED;AMBI_SATURATION;AMBI_ASPECT;AMBI_GAME_ZOOM"
+AMBI_BRIGHTNESS = "1.0"
+AMBI_FALLOFF = "1.8"
+AMBI_SPREAD = "0.06"
+AMBI_CORNER_RADIUS = "0.8"
+AMBI_BREATHING = "0.05"
+AMBI_BREATHING_SPEED = "1.5"
+AMBI_SATURATION = "1.6"
+AMBI_ASPECT = "1.3333"
+AMBI_GAME_ZOOM = "0.0"
